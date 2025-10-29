@@ -1,0 +1,77 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brocode class</title>
+</head>
+<style>
+.dsp{
+    text-align: center;
+    font-size: 40px;
+}
+.counter-container{
+     display: flex;
+     justify-content: center;
+     gap: 10px;
+
+}
+button{
+    margin-top: 10px;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    color: white;
+}
+.btn1{
+    background-color: green;
+}
+.btn1:hover{
+    background-color: white;
+    color: green;
+}
+.btn2{
+    background-color: white;
+    color: green;
+}
+.btn2:hover{
+    background-color: green;
+    color: white;
+}
+.btn3{
+    background-color: green;
+}
+.btn3:hover{
+    background-color: white;
+    color: green;
+}
+</style>
+<body>
+    <p>Counter</p>
+    <p class="display dsp">0</p>
+    <div class="counter-container">
+        <button class="btn1" onclick = increaseBtn()>Increase</button>
+        <button class="btn2" onclick = resetBtn()>Reset</button>
+        <button class="btn3" onclick = decreaseBtn()>Decrease</button>
+    </div>
+    <script>
+        let count = 0;
+     function increaseBtn(){
+        let display = document.querySelector('.display');
+        count = count + 1;
+        display.innerHTML = count;
+      }
+      function resetBtn(){
+        let display = document.querySelector('.display');
+        count = 0;
+        display.innerHTML = count;
+      }
+      function decreaseBtn(){
+        let display = document.querySelector('.display');
+        count = count - 1;
+        display.innerHTML = count;
+      }
+
+    </script>
+</body>
+</html>
